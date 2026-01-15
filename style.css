@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #fdeff2, #e6f0ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 26px;
+  width: 92%;
+  max-width: 360px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+h1 {
+  color: #d81b60;
+}
+
+p {
+  color: #555;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 12px;
+  background: #d81b60;
+  color: white;
+  font-size: 16px;
+}
+
+.fade-in {
+  animation: fadeIn 1.4s ease forwards;
+}
+
+.fade-in-delay {
+  opacity: 0;
+  animation: fadeIn 1.4s ease forwards;
+  animation-delay: 2.2s;
+}
+
+.fade-text {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  margin-top: 18px;
+}
+
+.show {
+  opacity: 1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
